@@ -87,6 +87,11 @@ func Pop[T comparable](a ...T) (T, []T) {
 	return a[len(a)-1], a[:len(a)-1]
 }
 
+// Shift removes the first element of a slice and returns it.
+func Shift[T comparable](a ...T) (T, []T) {
+	return a[0], a[1:]
+}
+
 // Insert adds an element at a given position in a slice.
 func Insert[T comparable](x T, idx int, a ...T) []T {
 	return append(a[:idx], append([]T{x}, a[idx:]...)...)

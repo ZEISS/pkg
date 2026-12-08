@@ -137,6 +137,30 @@ func TestPop(t *testing.T) {
 	}
 }
 
+func TestShift(t *testing.T) {
+	tests := []struct {
+		name     string
+		input    []int
+		el       int
+		expected []int
+	}{
+		{
+			name:     "shift from slice",
+			input:    []int{1, 2, 3},
+			el:       1,
+			expected: []int{2, 3},
+		},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			el, actual := slices.Shift(tt.input...)
+			assert.Equal(t, tt.el, el)
+			assert.Equal(t, tt.expected, actual)
+		})
+	}
+}
+
 func TestPush(t *testing.T) {
 	tests := []struct {
 		name     string
