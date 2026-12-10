@@ -38,7 +38,7 @@ require (
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c
 	gorm.io/gorm v1.31.2
 	helm.sh/helm v2.17.0+incompatible
-	helm.sh/helm/v3 v3.22.1
+	helm.sh/helm/v3 v3.22.2
 	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v0.37.3
 	sigs.k8s.io/controller-runtime v0.25.3
